@@ -1,1 +1,1 @@
-Welcome to the PreventItemPickups wiki!
+Welcome to the PreventItemPickup wiki!
