@@ -5,7 +5,7 @@ This is a list of commands
 ***
 
 ##### `/pip add <item>` 
-**Permission:** `preventitempickups.item.add` - permission to add prevented item
+**Permission:** `preventitempickup.item.add` - permission to add prevented item
 **Arguments:**
 * `item` item to add
 
@@ -14,7 +14,7 @@ This is a list of commands
 ***
 
 ##### `/pip remove <item>` 
-**Permission:** `preventitempickups.item.remove ` - permission to remove prevented item
+**Permission:** `preventitempickup.item.remove ` - permission to remove prevented item
 **Arguments:**
 * `item` item to remove
 
@@ -23,7 +23,7 @@ This is a list of commands
 ***
 
 ##### `/pip list` 
-**Permission:** `preventitempickups.item.list` - permission to list prevented item
+**Permission:** `preventitempickup.item.list` - permission to list prevented item
 **Arguments:**
 
 **Description:** List every item that user has prevented to pick up.
