@@ -34,6 +34,7 @@ database:
 ### `messages`
 This section is used to specifying database credentials
 * **`item-added`** - when the item has been added to prevented items
+* **`item-already-added`** - when the item has already been added to the prevented list
 * **`item-removed`** - when the item has been removed from prevented items
 * **`item-not-found`** - when the item name does not match anything
 * **`item-list-prefix`** - the prefix text when listing prevented items
@@ -45,6 +46,7 @@ This section is used to specifying database credentials
 ```YAML
 messages:
   item-added: "&aAdded the item to the prevented list!"
+  item-already-added: "&cThat item has already added to the prevented list!"
   item-removed: "&aRemoved the item from the prevented list!"
   item-not-found: "&cCould not find an item with that name."
   item-list-prefix: "&7Prevented items: "
