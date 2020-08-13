@@ -1,4 +1,4 @@
-These permissions are used across MaSuiteHomes. For detailed usage please check [Command Usage](https://github.com/masagameplay/MaSuiteHomes/wiki/Command-Usage) section.
+These permissions are used across PreventItemPickup. For detailed usage please check [Command Usage](https://github.com/masagameplay/PreventItemPickup/wiki/Command-Usage) section.
 
 ### Permissions
 | Permission node  | Description |
